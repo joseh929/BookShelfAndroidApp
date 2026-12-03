@@ -1,9 +1,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.BookShelf" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Dark Green theme color scheme -->
-        <item name="colorPrimary">#4CAF50</item>
-        <item name="colorPrimaryDark">#1B5E20</item>
-        <item name="colorSecondary">#81C784</item>
+    <!-- Keep a consistent light look for the presentation -->
+    <style name="Base.Theme.BookShelf" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorPrimaryDark">@color/indigo_primary_dark</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="colorAccent">@color/amber_accent</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/indigo_deep</item>
+        <item name="colorOutline">@color/card_stroke</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 </resources>
